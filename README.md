@@ -582,6 +582,7 @@ Looking for APIs and useful resources for your next project? Explore curated dir
 
 - **🌐 [AI i18n - GitHub](https://github.com/xnx3/translate)**: An AI-powered internationalization (i18n) solution that enables automatic HTML translation with just two lines of JavaScript. No page modifications, language configuration files, or API keys required. SEO-friendly and easy to integrate.
 - **🌊 [AquaScript](https://aquascript.xyz/)**: Create mock JSON APIs for development and testing. Useful when you need sample data or API responses without setting up a backend.
+- **🔎 [Chain.Love](https://polygon.chain.love/toolbox/apis)** lists Polygon RPC plans for mainnet and the Amoy testnet. For historical queries, compare the Archive and Pruned entries under Historical Data.
 - **🔗 [Free APIs - GitHub](https://free-apis.github.io/#/)**: A collection of free APIs that developers can explore and use while learning, building projects, or testing integrations.
 - **📖 [Free Developer Resources - GitHub](https://github.com/codu-code/free-developer-resources)**: A comprehensive collection of free resources for web developers, covering accessibility, APIs, blogs, books, courses, CSS, design, databases, developer tools, coding practice, and learning resources.
 - **🔌 [Public API Lists](https://github.com/public-api-lists/public-api-lists)**: A curated collection of free public APIs across multiple categories, searchable and community-maintained, with a free JSON API.
